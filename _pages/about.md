@@ -37,18 +37,7 @@ social: true
 
 I am a Master's student in ECE at **[UCLA](https://www.ucla.edu/)**, working where **hardware meets AI**. With a dual-degree undergraduate background from [UIUC](https://illinois.edu/) and [ZJU](https://www.zju.edu.cn/english/), I bridge efficient **analog / mixed-signal IC design** and modern **machine learning**, with a long-term interest in **brain-computer interfaces**.
 
-Recent work includes a 5 Gb/s wireline transmitter with a low-jitter PLL, a fully-differential folded-cascode op-amp, a MASH-1-1-1 delta-sigma modulator in 16nm FinFET, and an LSTM-based neural speech decoder.
-
 Currently open to **full-time** opportunities in Analog IC Design, AI Engineering, and Embedded Systems.
-
-<div class="stats">
-  <div class="stat"><div class="stat-num"><span class="count" data-to="5">5</span><small>Gb/s</small></div><div class="stat-label">wireline transmitter</div></div>
-  <div class="stat"><div class="stat-num"><span class="count" data-to="5.94" data-decimals="2">5.94</span><small>pJ/bit</small></div><div class="stat-label">TX energy efficiency</div></div>
-  <div class="stat"><div class="stat-num"><span class="count" data-to="16">16</span><small>nm</small></div><div class="stat-label">FinFET ΔΣ modulator</div></div>
-  <div class="stat"><div class="stat-num"><span class="count" data-to="19.59" data-decimals="2">19.59</span><small>%</small></div><div class="stat-label">phoneme error rate</div></div>
-  <div class="stat"><div class="stat-num"><span class="count" data-to="{{ site.projects | size }}">{{ site.projects | size }}</span><small>projects</small></div><div class="stat-label">and counting</div></div>
-  <div class="stat"><div class="stat-num"><span class="count" data-to="1">1</span><small><span class="launch" role="button" tabindex="0" title="Launch!">🚀</span></small></div><div class="stat-label">rocket launched &amp; recovered</div></div>
-</div>
 
 <blockquote class="about-quote">
   <p>
