@@ -10,9 +10,7 @@ last_name: Chen (陈杨弘挥)
 description: >
   Yanghonghui (Ryan) Chen. MS ECE student at UCLA (BS at UIUC & ZJU) working on analog/mixed-signal IC design, AI/ML hardware, and brain-computer interfaces.
 footer_text: >
-  # Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  # Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  # Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: Yanghonghui Chen, Ryan Chen, UCLA, analog IC design, mixed-signal, PLL, brain-computer interface, machine learning, portfolio # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
