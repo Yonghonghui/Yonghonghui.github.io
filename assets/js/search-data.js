@@ -104,6 +104,11 @@ ninja.data = [{
           description: "Developed an Android app that analyzes live 2048 game state and suggests optimal moves",
           section: "Projects",handler: () => {
               window.location.href = "/projects/game_2048_assistant/";
+            },},{id: "projects-end-to-end-design-fabrication-amp-launch-of-an-l1-high-power-rocket",
+          title: 'End-to-End Design, Fabrication &amp;amp; Launch of an L1 High-Power Rocket',
+          description: "Designed, simulated, built and flew my own Level 1 high-power rocket with the Illinois Space Society at UIUC, from CAD and flight simulation to a successful launch and intact recovery.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/l1_rocket/";
             },},{id: "projects-simulating-neuron-circuit-design",
           title: 'Simulating Neuron Circuit Design',
           description: "Designed and simulated a circuit to model signal transmission along three neurons",
