@@ -1614,3 +1614,352 @@ ninja-keys::part(ninja-input-wrapper) {
     font-size: 0.88rem;
   }
 }
+
+// ---------------------------------------------------------------------------
+// Playful UI (custom): name gradient, oscilloscope, typewriter, stats,
+// journey timeline, reveal, tilt, rocket easter egg, rocket stages
+// ---------------------------------------------------------------------------
+
+.post-title .font-weight-bold {
+  background: linear-gradient(90deg, var(--global-theme-color), #ff7a59 55%, #ffc24b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.scope {
+  position: relative;
+  height: 86px;
+  margin: 0 0 1.25rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background:
+    radial-gradient(ellipse at center, rgba(128, 128, 128, 0.06), transparent 70%),
+    var(--global-card-bg-color);
+  overflow: hidden;
+
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .scope-label {
+    position: absolute;
+    top: 6px;
+    font-family: monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    color: var(--global-text-color-light);
+  }
+
+  .scope-label-left {
+    left: 10px;
+  }
+
+  .scope-label-right {
+    right: 10px;
+    color: #e5484d;
+    animation: scope-blink 1.6s steps(2, start) infinite;
+  }
+}
+
+@keyframes scope-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.typer {
+  font-family: monospace;
+  font-size: 1.1rem;
+  margin-top: -0.25rem;
+  color: var(--global-text-color-light);
+
+  #typer {
+    color: var(--global-theme-color);
+    font-weight: 700;
+  }
+
+  .typer-caret {
+    color: var(--global-theme-color);
+    animation: caret-blink 1s steps(2, start) infinite;
+  }
+}
+
+@keyframes caret-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 1.5rem 0;
+}
+
+@media (max-width: 576px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.stat {
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background-color: var(--global-card-bg-color);
+
+  .stat-num {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--global-theme-color);
+    font-variant-numeric: tabular-nums;
+
+    small {
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-left: 4px;
+      color: var(--global-text-color-light);
+    }
+  }
+
+  .stat-label {
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+.launch {
+  cursor: pointer;
+  display: inline-block;
+  transition: transform 0.2s ease;
+
+  &:hover,
+  &:focus {
+    transform: translate(2px, -3px) rotate(-8deg);
+    outline: none;
+  }
+}
+
+.journey {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 1.25rem 0 2rem;
+  padding-top: 8px;
+
+  .journey-trace {
+    position: absolute;
+    top: 17px;
+    left: 10px;
+    right: calc(33.333% - 18px);
+    height: 3px;
+    border-radius: 2px;
+    background: repeating-linear-gradient(90deg, var(--global-theme-color) 0 14px, transparent 14px 20px);
+    opacity: 0.55;
+    overflow: hidden;
+  }
+
+  .journey-pulse {
+    position: absolute;
+    top: -3px;
+    left: 0;
+    width: 40px;
+    height: 9px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, var(--global-theme-color), transparent);
+    animation: journey-pulse 3s linear infinite;
+  }
+
+  .journey-node {
+    position: relative;
+  }
+
+  .journey-via {
+    width: 20px;
+    height: 20px;
+    margin-bottom: 0.6rem;
+    border-radius: 50%;
+    border: 3px solid var(--global-theme-color);
+    background-color: var(--global-bg-color);
+    position: relative;
+    z-index: 1;
+  }
+
+  .journey-via-active {
+    background-color: var(--global-theme-color);
+    box-shadow: 0 0 0 0 var(--global-theme-color);
+    animation: via-ping 2s ease-out infinite;
+  }
+
+  .journey-school {
+    font-weight: 700;
+    font-size: 1.15rem;
+  }
+
+  .journey-place {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+  }
+
+  .journey-degree {
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+  }
+}
+
+@keyframes journey-pulse {
+  from {
+    transform: translateX(-40px);
+  }
+  to {
+    transform: translateX(1200px);
+  }
+}
+
+@keyframes via-ping {
+  0% {
+    box-shadow: 0 0 0 0 rgba(128, 128, 128, 0.5);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgba(128, 128, 128, 0);
+  }
+}
+
+.easter-hint {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--global-text-color-light);
+  opacity: 0.6;
+
+  kbd {
+    padding: 1px 5px;
+    margin: 0 1px;
+    font-size: 0.7rem;
+  }
+}
+
+// Scroll reveal (classes are added by assets/js/fun.js)
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.reveal.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+// Tilt + glare (class added by assets/js/fun.js)
+.tilt {
+  position: relative;
+  transition:
+    transform 0.15s ease-out,
+    box-shadow 0.2s ease,
+    opacity 0.6s ease;
+  will-change: transform;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 255, 255, 0.18), transparent 55%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  &:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+
+    &::after {
+      opacity: 1;
+    }
+  }
+}
+
+.rocket-fly {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 9999;
+  font-size: 2.6rem;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.rocket-puff {
+  position: fixed;
+  z-index: 9998;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 170, 60, 0.9), rgba(160, 160, 160, 0.5) 60%, transparent 70%);
+  animation: puff 1.2s ease-out forwards;
+}
+
+@keyframes puff {
+  to {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey .journey-pulse,
+  .journey .journey-via-active,
+  .scope .scope-label-right,
+  .typer .typer-caret {
+    animation: none;
+  }
+}
+
+// Rocket project: stage strip
+.rocket-stages {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 1.25rem 0 2rem;
+
+  > div {
+    position: relative;
+    padding: 0.7rem 0.75rem;
+    border: 1px solid var(--global-divider-color);
+    border-top: 3px solid var(--global-theme-color);
+    border-radius: 8px;
+    background-color: var(--global-card-bg-color);
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+  }
+
+  span {
+    display: block;
+    font-family: monospace;
+    font-size: 0.7rem;
+    color: var(--global-theme-color);
+  }
+
+  strong {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--global-text-color);
+    margin-bottom: 2px;
+  }
+}
+
+@media (max-width: 768px) {
+  .rocket-stages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

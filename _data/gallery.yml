@@ -1,6 +1,8 @@
-# - full: /assets/img/gallery/my1.jpg
-#   caption: Taken at Golden Gate Bridge, San Francisco 🌉
+- full: /assets/img/gallery/Emotiv.jpg
+  caption: At the EMOTIV booth, China International Fair for Investment and Trade (CIFIT), Xiamen, Sept 8, 2026. 🧠
+
+- full: /assets/img/gallery/emotiv_demo.jpg
+  caption: Demonstrating EMOTIV's EEG headset to international visitors at CIFIT 2026, Xiamen. 🎧
 
 - full: /assets/img/gallery/Xinfinity.jpg
-  caption: Taken at Zijinggang Campus, Zhejiang Univeristy on the eve of the New Year 2025. 🎆
-# 可以继续添加更多照片 
+  caption: Taken at Zijingang Campus, Zhejiang University on the eve of the New Year 2025. 🎆

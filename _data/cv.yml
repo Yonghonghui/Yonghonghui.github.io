@@ -8,6 +8,29 @@
     - name: Languages
       value: English, Chinese
 
+- title: Research Interests
+  type: nested_list
+  contents:
+    - title: Brain-Computer Interfaces (BCI) & Neural Engineering
+      items:
+        - "Neural Signal Processing & Decoding: Advanced feature extraction and sequence modeling (LSTM/GRU/Transformer) for real-time speech/motor decoding from EEG/iEEG."
+        - "Multimodal Sensor Fusion: Integrating heterogeneous data sources (e.g., bio-signals, eye-tracking) to enhance BCI robustness and information transfer rates."
+        - "Neuromorphic Computing & RRAM: Exploring compute-in-memory architectures and resistive memory (RRAM) for energy-efficient neural interfacing."
+        - "Closed-Loop BCI Systems: Designing low-latency, feedback-driven systems for therapeutic applications and neuro-rehabilitation."
+
+    - title: Integrated Circuits & VLSI Systems
+      items:
+        - "Mixed-Signal IC Design: High-precision Data Converters (Delta-Sigma ADCs), PLLs, and Clocking circuits for biomedical applications."
+        - "Hardware Accelerators for AI: ASIC implementation of machine learning algorithms, focusing on power-efficient inference logic in advanced FinFET nodes."
+        - "Design-Technology Co-Optimization (DTCO): Power-performance-area (PPA) trade-offs in nanometer CMOS processes (180nm to 16nm FinFET)."
+
+    - title: Artificial Intelligence & Efficient Computing
+      items:
+        - "Privacy-Preserving Machine Learning: Federated Learning (e.g., pFedMe) algorithms addressing data heterogeneity and class imbalance in distributed healthcare networks."
+        - "Edge AI & TinyML: Optimizing deep learning models via quantization, pruning, and hardware-aware training for deployment on resource-constrained embedded devices."
+        - "Computer Vision & Pattern Recognition: Real-time object detection and image reconstruction optimized for GPU (CUDA) and parallel processing architectures."
+        - "Explainable AI (XAI): Enhancing model interpretability in critical biomedical decision-making systems."
+
 - title: Education
   type: time_table
   contents:
@@ -165,29 +188,6 @@
     - year: "2021-2022 Academic Year"
       items:
         - "Outstanding Performance in Social Work Award - Zhejiang University"
-
-- title: Research Interests
-  type: nested_list
-  contents:
-    - title: Brain-Computer Interfaces (BCI) & Neural Engineering
-      items:
-        - "Neural Signal Processing & Decoding: Advanced feature extraction and sequence modeling (LSTM/GRU/Transformer) for real-time speech/motor decoding from EEG/iEEG."
-        - "Multimodal Sensor Fusion: Integrating heterogeneous data sources (e.g., bio-signals, eye-tracking) to enhance BCI robustness and information transfer rates."
-        - "Neuromorphic Computing & RRAM: Exploring compute-in-memory architectures and resistive memory (RRAM) for energy-efficient neural interfacing."
-        - "Closed-Loop BCI Systems: Designing low-latency, feedback-driven systems for therapeutic applications and neuro-rehabilitation."
-
-    - title: Integrated Circuits & VLSI Systems
-      items:
-        - "Mixed-Signal IC Design: High-precision Data Converters (Delta-Sigma ADCs), PLLs, and Clocking circuits for biomedical applications."
-        - "Hardware Accelerators for AI: ASIC implementation of machine learning algorithms, focusing on power-efficient inference logic in advanced FinFET nodes."
-        - "Design-Technology Co-Optimization (DTCO): Power-performance-area (PPA) trade-offs in nanometer CMOS processes (180nm to 16nm FinFET)."
-
-    - title: Artificial Intelligence & Efficient Computing
-      items:
-        - "Privacy-Preserving Machine Learning: Federated Learning (e.g., pFedMe) algorithms addressing data heterogeneity and class imbalance in distributed healthcare networks."
-        - "Edge AI & TinyML: Optimizing deep learning models via quantization, pruning, and hardware-aware training for deployment on resource-constrained embedded devices."
-        - "Computer Vision & Pattern Recognition: Real-time object detection and image reconstruction optimized for GPU (CUDA) and parallel processing architectures."
-        - "Explainable AI (XAI): Enhancing model interpretability in critical biomedical decision-making systems."
 
 - title: Other Interests
   type: list

@@ -4,7 +4,6 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: CV-Yanghonghui Chen.pdf
 description: My curriculum vitae.
 toc:
   sidebar: left

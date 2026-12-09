@@ -15,8 +15,8 @@ profile:
     <p>📍 Los Angeles, CA</p>
     <p>📧 <a href="mailto:honghui25@g.ucla.edu">honghui25@g.ucla.edu</a></p>
     <div class="profile-buttons">
-      <a class="profile-btn profile-btn-primary" href="/assets/pdf/CV-Yanghonghui%20Chen.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i> Resume</a>
-      <a class="profile-btn" href="https://github.com/Yonghonghui" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a class="profile-btn profile-btn-primary" href="https://github.com/Yonghonghui" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a class="profile-btn" href="https://www.linkedin.com/in/yanghonghui-chen-065b442a2" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
     </div>
 
 news: false
@@ -25,13 +25,30 @@ selected_papers: false
 social: true
 ---
 
+<div class="scope" aria-hidden="true">
+  <canvas id="scope-canvas"></canvas>
+  <span class="scope-label scope-label-left">CH1 · neural.spikes</span>
+  <span class="scope-label scope-label-right">● LIVE</span>
+</div>
+
 # Hello, I'm Ryan! 👋
+
+<p class="typer">I build <span id="typer" data-words='["PLLs &amp; op-amps", "brain-computer interfaces", "neural speech decoders", "CUDA-accelerated CNNs", "FPGA games", "rockets 🚀"]'>analog circuits</span><span class="typer-caret">▍</span></p>
 
 I am a Master's student in ECE at **[UCLA](https://www.ucla.edu/)**, working where **hardware meets AI**. With a dual-degree undergraduate background from [UIUC](https://illinois.edu/) and [ZJU](https://www.zju.edu.cn/english/), I bridge efficient **analog / mixed-signal IC design** and modern **machine learning**, with a long-term interest in **brain-computer interfaces**.
 
 Recent work includes a 5 Gb/s wireline transmitter with a low-jitter PLL, a fully-differential folded-cascode op-amp, a MASH-1-1-1 delta-sigma modulator in 16nm FinFET, and an LSTM-based neural speech decoder.
 
-Currently open to **full-time / internship** opportunities in Analog IC Design, AI Engineering, and Embedded Systems.
+Currently open to **full-time** opportunities in Analog IC Design, AI Engineering, and Embedded Systems.
+
+<div class="stats">
+  <div class="stat"><div class="stat-num"><span class="count" data-to="5">5</span><small>Gb/s</small></div><div class="stat-label">wireline transmitter</div></div>
+  <div class="stat"><div class="stat-num"><span class="count" data-to="5.94" data-decimals="2">5.94</span><small>pJ/bit</small></div><div class="stat-label">TX energy efficiency</div></div>
+  <div class="stat"><div class="stat-num"><span class="count" data-to="16">16</span><small>nm</small></div><div class="stat-label">FinFET ΔΣ modulator</div></div>
+  <div class="stat"><div class="stat-num"><span class="count" data-to="19.59" data-decimals="2">19.59</span><small>%</small></div><div class="stat-label">phoneme error rate</div></div>
+  <div class="stat"><div class="stat-num"><span class="count" data-to="{{ site.projects | size }}">{{ site.projects | size }}</span><small>projects</small></div><div class="stat-label">and counting</div></div>
+  <div class="stat"><div class="stat-num"><span class="count" data-to="1">1</span><small><span class="launch" role="button" tabindex="0" title="Launch!">🚀</span></small></div><div class="stat-label">rocket launched &amp; recovered</div></div>
+</div>
 
 <blockquote class="about-quote">
   <p>
@@ -44,6 +61,30 @@ Currently open to **full-time / internship** opportunities in Analog IC Design, 
   </p>
   <footer>— Bruce Lee (1971)</footer>
 </blockquote>
+
+## Journey 🧭
+
+<div class="journey">
+  <div class="journey-trace"><span class="journey-pulse"></span></div>
+  <div class="journey-node">
+    <div class="journey-via"></div>
+    <div class="journey-school">ZJU</div>
+    <div class="journey-place">Haining, China</div>
+    <div class="journey-degree">B.Eng. Electrical Engineering &amp; Automation</div>
+  </div>
+  <div class="journey-node">
+    <div class="journey-via"></div>
+    <div class="journey-school">UIUC</div>
+    <div class="journey-place">Urbana-Champaign, IL</div>
+    <div class="journey-degree">B.S. Electrical Engineering</div>
+  </div>
+  <div class="journey-node">
+    <div class="journey-via journey-via-active"></div>
+    <div class="journey-school">UCLA</div>
+    <div class="journey-place">Los Angeles, CA</div>
+    <div class="journey-degree">M.S. Electrical &amp; Computer Engineering · now</div>
+  </div>
+</div>
 
 ## Research Interests 🔬
 
@@ -65,7 +106,7 @@ Currently open to **full-time / internship** opportunities in Analog IC Design, 
   </div>
 </div>
 
-## Featured Projects 🚀
+## Featured Projects <span class="launch" role="button" tabindex="0" title="Launch!">🚀</span>
 
 {% assign featured = site.projects | where: "featured", true | sort: "importance" %}
 <div class="projects featured-projects">
@@ -95,10 +136,12 @@ Currently open to **full-time / internship** opportunities in Analog IC Design, 
 <div class="skill-group">
   <h4>Embedded &amp; Hardware</h4>
   <div class="skill-tags">
-    <span>C / C++</span><span>STM32</span><span>PCB Design</span><span>RS-485</span><span>Raspberry Pi</span><span>MATLAB</span>
+    <span>C / C++</span><span>STM32</span><span>PCB Design</span><span>RS-485</span><span>Raspberry Pi</span><span>MATLAB</span><span>CAD &amp; 3D Printing</span>
   </div>
 </div>
 
 ## On GitHub <i class="fa-brands fa-github"></i>
 
 Most of my course and research code lives on **[github.com/Yonghonghui](https://github.com/Yonghonghui)**. Browse the pinned repositories on the [Repositories page]({{ '/repositories/' | relative_url }}).
+
+<p class="easter-hint">psst… try <kbd>↑</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd><kbd>←</kbd><kbd>→</kbd><kbd>B</kbd><kbd>A</kbd></p>
