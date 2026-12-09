@@ -4,6 +4,7 @@ title: 5 Gb/s Wireline Transmitter with Low-Jitter PLL
 description: High-speed transmitter in 180nm CMOS featuring a 2.5 GHz LC-VCO and hybrid divider architecture.
 img: assets/img/projects/pll/transmitter_top.png
 importance: 1
+featured: true
 category: Analog/Digital/Mixed Integrated Circuit Design
 ---
 

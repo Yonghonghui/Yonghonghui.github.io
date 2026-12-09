@@ -2,6 +2,7 @@
 layout: page
 title: Hook&Hair Structure 3D-Printing based on Path Control
 description: Designed and implemented 3D-printed hook structures with path control optimization for various surface attachments
+img: assets/img/projects/3d_hook/1.png
 importance: 4
 category: Embedded & Hardware Systems
 ---

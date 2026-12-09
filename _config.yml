@@ -8,12 +8,12 @@ middle_name:
 last_name: Chen (陈杨弘挥)
 # contact_note: >
 description: >
-  Hello, I'm Yanghonghui Chen, but you can call me Ryon. I'm a passionate and curious neuroscience & engineering enthusiast with a deep interest in brain-computer interfaces (BCIs), neural computation, and artificial intelligence. Currently pursuing my studies with a focus on bridging the gap between neuroscience and cutting-edge technology, I aim to contribute to the development of innovative neural prosthetics and rehabilitation systems. Throughout my academic journey, I’ve had the opportunity to engage in diverse research projects, from exploring neuromorphic chips to designing analog over-the-air communication systems for federated learning. I am particularly excited about applying deep learning techniques to enhance BCIs and their potential to improve lives, especially in motor function restoration and mental health treatment. Through my work, I strive to bring the future of brain-computer interaction closer to reality, with the vision of creating accessible, effective, and scalable solutions for everyone.
+  Yanghonghui (Ryan) Chen. MS ECE student at UCLA (BS at UIUC & ZJU) working on analog/mixed-signal IC design, AI/ML hardware, and brain-computer interfaces.
 footer_text: >
   # Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   # Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   # Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Yanghonghui Chen, Ryan Chen, UCLA, analog IC design, mixed-signal, PLL, brain-computer interface, machine learning, portfolio # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 url: https://Yonghonghui.github.io # the base hostname & protocol for your site
@@ -62,9 +62,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://yonghonghui.github.io/assets/img/my3.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -158,7 +158,7 @@ collections:
     permalink: /:collection/:title/
 
 announcements:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 

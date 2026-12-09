@@ -4,6 +4,7 @@ title: High-Precision Fully-Differential Folded-Cascode Op-Amp
 description: Low-power analog amplifier design in 180nm CMOS with continuous-time CMFB.
 img: assets/img/projects/opamp/schematic.png
 importance: 2
+featured: true
 category: Analog/Digital/Mixed Integrated Circuit Design
 # github: https://github.com/yourusername/project-repo
 ---

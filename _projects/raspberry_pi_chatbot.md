@@ -2,6 +2,7 @@
 layout: page
 title: IoT Private Chatbot
 description: Developed a Raspberry Pi based IoT system as a private chatbot with face and speaker recognition
+img: assets/img/projects/raspi_iot/1.png
 importance: 3
 category: Embedded & Hardware Systems
 github: https://github.com/Yonghonghui/ECE479-raspberry-pi4

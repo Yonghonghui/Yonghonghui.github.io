@@ -1,14 +1,39 @@
-github_users:
-  - Yonghonghui
-  # - alshedivat
+# Rendered as static cards on /repositories/ (no third-party image services).
+github_user: Yonghonghui
 
-repo_description_lines_max: 2
+repos:
+  - name: ECEM216-MASH-1-1-1-Digital-Delta-Sigma-Modulator
+    description: High-speed MASH-1-1-1 digital delta-sigma modulator targeting 500 MHz in TSMC 16nm FinFET. RTL, multi-corner synthesis (DC) and power/timing sign-off (PrimeTime PX).
+    language: Verilog
+    color: "#b2b7f8"
+    project: /projects/ece216/
 
-github_repos:
-  # - alshedivat/al-folio
-  # - jekyll/jekyll
-  # - twbs/bootstrap
-  # - jquery/jquery
-  # - FortAwesome/Font-Awesome
-  # - mathjax/MathJax
-  # - jpswalsh/academicons
+  - name: Neural-Speech-Decoding
+    description: Brain-to-text system decoding phonemes from intracranial neural signals with optimized LSTM architectures (19.59% PER).
+    language: Jupyter Notebook
+    color: "#DA5B0B"
+    project: /projects/ece243/
+
+  - name: Four-Axis-Vacuum-Stage
+    description: STM32-based four-axis robotic vacuum stage for uniform 3D nanocoating inside a magnetron sputtering chamber.
+    language: C
+    color: "#555555"
+    project: /projects/senior_design/
+
+  - name: ECE-385---Digital-Systems-Laboratory
+    description: SystemVerilog labs and a multiplayer "Crazy Arcade" action game on FPGA with a MicroBlaze CPU, real-time graphics and sound.
+    language: SystemVerilog
+    color: "#DAE1C2"
+    project: /projects/fpga_game/
+
+  - name: ECE420-Final-Project
+    description: Android app combining real-time image processing and AI decision-making to suggest optimal 2048 moves.
+    language: Java
+    color: "#b07219"
+    project: /projects/game_2048_assistant/
+
+  - name: ECE479-raspberry-pi4
+    description: Raspberry Pi 4 IoT private chatbot with face detection and speaker recognition.
+    language: Jupyter Notebook
+    color: "#DA5B0B"
+    project: /projects/raspberry_pi_chatbot/

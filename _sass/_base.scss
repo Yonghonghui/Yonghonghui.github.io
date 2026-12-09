@@ -1372,3 +1372,219 @@ ninja-keys::part(ninja-input-wrapper) {
     color: #666;
   }
 }
+
+// ---------------------------------------------------------------------------
+// About page (custom)
+// ---------------------------------------------------------------------------
+
+.profile-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.profile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 6px;
+  color: var(--global-theme-color) !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: var(--global-theme-color);
+    color: var(--global-hover-text-color, #fff) !important;
+  }
+}
+
+.profile-btn-primary {
+  background-color: var(--global-theme-color);
+  color: var(--global-bg-color) !important;
+
+  &:hover {
+    opacity: 0.85;
+    color: var(--global-bg-color) !important;
+  }
+}
+
+.about-quote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--global-theme-color);
+  border-radius: 4px;
+  background-color: var(--global-code-bg-color);
+
+  p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+    color: var(--global-text-color);
+  }
+
+  footer {
+    text-align: right;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9em;
+    color: var(--global-text-color-light);
+  }
+}
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 1rem 0 2rem;
+}
+
+.interest-card {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background-color: var(--global-card-bg-color);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  }
+
+  .interest-icon {
+    font-size: 1.5rem;
+    color: var(--global-theme-color);
+    margin-bottom: 0.4rem;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+    margin: 0;
+  }
+}
+
+.featured-projects {
+  margin-top: 1rem;
+}
+
+.see-all {
+  text-align: right;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.skill-group {
+  margin-bottom: 1rem;
+
+  h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  span {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    border: 1px solid var(--global-divider-color);
+    background-color: var(--global-code-bg-color);
+    color: var(--global-text-color);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Repositories page (custom, static cards)
+// ---------------------------------------------------------------------------
+
+.gh-profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background-color: var(--global-card-bg-color);
+
+  > i {
+    font-size: 2.5rem;
+    color: var(--global-text-color);
+  }
+
+  .gh-profile-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background-color: var(--global-card-bg-color);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  }
+
+  .repo-name {
+    font-weight: 600;
+    word-break: break-word;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    flex-grow: 1;
+    font-size: 0.88rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.75rem;
+  }
+
+  .repo-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    color: var(--global-text-color-light);
+  }
+
+  .lang-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+  }
+}

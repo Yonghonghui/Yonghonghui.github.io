@@ -2,7 +2,7 @@
 layout: page
 title: FPGA Multiplayer Game
 description: Implemented a multiplayer action game 'Crazy Arcade' on FPGA using SystemVerilog
-# img: assets/img/projects/fpga_game/thumbnail.jpg
+img: assets/img/projects/fpga_game/start.jpg
 importance: 4
 category: Analog/Digital/Mixed Integrated Circuit Design
 github: https://github.com/Yonghonghui/ECE-385---Digital-Systems-Laboratory

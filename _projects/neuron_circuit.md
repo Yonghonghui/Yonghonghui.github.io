@@ -2,6 +2,7 @@
 layout: page
 title: Simulating Neuron Circuit Design
 description: Designed and simulated a circuit to model signal transmission along three neurons
+img: assets/img/projects/neuron_sim/1.jpg
 importance: 3
 category: Brain‑Computer Interfaces & Neural Modeling
 ---
